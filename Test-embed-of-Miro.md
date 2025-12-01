@@ -1,1 +1,1 @@
-<iframe width="768" height="432" src="https://miro.com/app/live-embed/uXjVLpRHVy4=/?embedMode=view_only_without_ui&moveToViewport=-3708,-3105,4315,2094&embedId=461294036248" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
+https://miro.com/app/live-embed/uXjVLpRHVy4=/?embedMode=view_only_without_ui&moveToViewport=-3708%2C-3105%2C4315%2C2094&embedId=461294036248
